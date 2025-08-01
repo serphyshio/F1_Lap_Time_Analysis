@@ -1,4 +1,4 @@
-## Statistical Analysis & Tests
+# F1 Lap Time Analysis & Tests
 
 In this report, we explore correlations between lap times and all other variables, using F1 race data from **2018 to 2022**. Comparisons outside this period may be less reliable due to changes in regulations, technology, and track configurations.
 
